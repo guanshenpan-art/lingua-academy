@@ -1,0 +1,11 @@
+{
+  "name": "LINGUA Language Academy",
+  "short_name": "LINGUA",
+  "description": "Offline-first multilingual learning journal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f2",
+  "theme_color": "#eee4da",
+  "icons": []
+}

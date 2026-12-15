@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eee4da"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>LINGUA — Language Academy</title>
+<style>
+:root{--ink:#302c29;--paper:#f8f6f2;--card:#fff;--line:#e5dfd7;--accent:#b66b61;--muted:#817a73}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px system-ui,-apple-system,sans-serif}
+header,main,footer{max-width:850px;margin:auto;padding:16px}
+header{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:end}
+.logo{font: bold 32px Georgia,serif;letter-spacing:-2px}.ey{font-size:10px;letter-spacing:2px;color:var(--muted)}
+nav{display:flex;gap:7px;overflow:auto;padding:12px 16px;max-width:850px;margin:auto}
+button{cursor:pointer;font:inherit}.navbtn,.outline{border:1px solid var(--line);background:white;border-radius:25px;padding:9px 13px;white-space:nowrap;font-size:12px}
+.navbtn.active,.primary{background:var(--ink);color:white;border-color:var(--ink)}
+section{display:none}section.active{display:block}.hero{background:#e9dfd3;border-radius:14px;padding:25px;margin:8px 0 18px}
+h1,h2,.ser{font-family:Georgia,serif;letter-spacing:-1px}.hero h1{font-size:38px;line-height:1.05;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;margin:10px 0}
+.tile{background:white;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:left}
+.primary{border:0;border-radius:8px;padding:11px 15px;font-weight:600}
+input,textarea,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:white;margin:5px 0 10px;font:inherit}
+label{font-size:12px;color:var(--muted)}.muted{color:var(--muted);font-size:12px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.word{padding:12px 0;border-bottom:1px solid var(--line)}.tag{font-size:10px;background:#f0ece7;border-radius:20px;padding:4px 8px}
+.flash{background:#eee4da;border-radius:12px;min-height:170px;display:grid;place-content:center;text-align:center;padding:20px;color:#302c29}
+#offlineStatus{padding:10px;border-radius:8px;background:#edf4ed;font-size:12px}
+a{color:inherit}footer{border-top:1px solid var(--line);margin-top:30px;color:var(--muted);font-size:12px}
+@media(min-width:600px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header><div><div class="ey">YOUR PERSONAL LANGUAGE INSTITUTE</div><div class="logo">LINGUA<span style="color:#b66b61">.</span></div><div class="ey">LANGUAGE · BUSINESS · CULTURE</div></div><div class="ey">OFFLINE-FIRST EDITION</div></header>
+<nav>
+<button class="navbtn active" data-page="home">HOME</button><button class="navbtn" data-page="courses">COURSES</button><button class="navbtn" data-page="vocab">VOCABULARY</button><button class="navbtn" data-page="review">REVIEW</button><button class="navbtn" data-page="offline">OFFLINE CENTER</button>
+</nav>
+<main>
+<section id="home" class="active">
+<div class="hero"><div class="ey">A WORLD OF LANGUAGES AWAITS</div><h1>Learn beyond<br>the textbook.</h1><p>Academic English, business communication, Japanese, Korean and more.</p><button class="primary" data-jump="courses">EXPLORE COURSES ↗</button></div>
+<div class="grid"><div class="card"><div class="ey">VOCABULARY</div><h2 id="totalWords">0</h2><span class="muted">Saved words</span></div><div class="card"><div class="ey">OFFLINE STATUS</div><h2 id="homeStatus">Checking…</h2><span class="muted">App availability</span></div></div>
+<div class="ey">YOUR LEARNING TRACKS</div><div class="grid three">
+<button class="tile" data-trackjump="English">🇬🇧 <b>English</b><br><small>GSAT · Business</small></button>
+<button class="tile" data-trackjump="Japanese">🇯🇵 <b>日本語</b><br><small>JLPT · Conversation</small></button>
+<button class="tile" data-trackjump="Korean">🇰🇷 <b>한국어</b><br><small>TOPIK · Conversation</small></button>
+</div>
+</section>
+<section id="courses"><div class="ey">01 / CURRICULUM</div><h2>Course Catalogue</h2>
+<div class="grid three"><button class="tile" data-track="English">🇬🇧 English</button><button class="tile" data-track="Japanese">🇯🇵 Japanese</button><button class="tile" data-track="Korean">🇰🇷 Korean</button></div><div id="courseList"></div>
+</section>
+<section id="vocab"><div class="ey">02 / PERSONAL DICTIONARY</div><h2>Vocabulary Library</h2>
+<label>Language<select id="vLang"><option>English</option><option>Japanese</option><option>Korean</option></select></label>
+<label>Word<input id="word" placeholder="Word / 単語 / 단어"></label><label>Chinese meaning<input id="meaning" placeholder="中文解釋"></label><label>Pronunciation<input id="pron" placeholder="Optional"></label><label>Example<textarea id="example" rows="2"></textarea></label>
+<button class="primary" id="addWord">SAVE WORD</button><div id="wordList"></div>
+</section>
+<section id="review"><div class="ey">03 / ACTIVE RECALL</div><h2>Flashcard Review</h2><label>Language<select id="rLang"><option>English</option><option>Japanese</option><option>Korean</option></select></label>
+<div class="flash" id="flash" tabindex="0"><div class="ey" id="flashSide">WORD</div><h2 id="flashWord">No words yet</h2><p class="muted" id="flashHint">Add vocabulary first.</p></div><div class="row"><button class="outline" id="prev">← Previous</button><button class="outline" id="flip">Flip card</button><button class="outline" id="next">Next →</button></div>
+</section>
+<section id="offline"><div class="ey">04 / OFFLINE LEARNING</div><h2>Offline Center</h2>
+<div id="offlineStatus">Checking offline readiness…</div>
+<div class="card"><b>App shell</b><p class="muted">The main page, styles, scripts and built-in lesson catalogue are cached after the first successful online visit. Open the site once while online before going offline.</p><button class="primary" id="cacheNow">CACHE APP NOW</button><p class="muted" id="cacheMessage"></p></div>
+<div class="card"><b>My offline data</b><p class="muted">Vocabulary entries are saved on this device and remain available offline. Export a backup regularly if you use multiple devices.</p><button class="outline" id="export">EXPORT VOCABULARY BACKUP</button></div>
+<div class="card"><b>Install on iPhone / iPad</b><ol class="muted"><li>Open the hosted website in Safari while online.</li><li>Tap Share.</li><li>Choose “Add to Home Screen”.</li><li>Open LINGUA from the new home-screen icon once while online.</li><li>After the app shell has been cached, try Airplane Mode.</li></ol></div>
+<div class="card"><b>What works offline?</b><p class="muted">Cached app interface, built-in course outlines, your locally saved vocabulary and flashcards. Online-only services such as cloud sync, remote AI tutoring and new online content are not included in this starter edition.</p></div>
+</section>
+</main><footer>LINGUA JOURNAL · OFFLINE-FIRST LANGUAGE LEARNING</footer>
+<script>
+const courses={
+English:[["GSAT","Core vocabulary, polysemy and collocations"],["GSAT","Cloze tests: context, grammar and phrases"],["GSAT","Reading: main idea, inference and reference"],["GSAT","Translation and two-paragraph essay writing"],["BUSINESS","Business vocabulary: revenue, profit, equity, stakeholders"],["BUSINESS","Emails, meetings, presentations and negotiation"],["BUSINESS","International trade, marketing and case studies"]],
+Japanese:[["FOUNDATION","Hiragana, katakana, dakuten and contracted sounds"],["FOUNDATION","Pronunciation, particles and basic sentence patterns"],["JLPT N5–N4","Verb forms, adjectives, daily conversation"],["JLPT N3","Intermediate grammar and reading"],["JLPT N2–N1","Advanced reading, vocabulary and nuance"],["LIFE","Travel, shopping, daily conversation and fandom Japanese"]],
+Korean:[["FOUNDATION","Hangul consonants, vowels and syllable blocks"],["FOUNDATION","받침, liaison and sound-change rules"],["TOPIK I","Basic grammar, vocabulary and daily conversation"],["TOPIK II","Intermediate grammar, reading and writing"],["LIFE","Natural conversation, honorifics and K-pop fandom Korean"]]};
+let words=JSON.parse(localStorage.getItem("lingua_pwa_words")||"[]"),track="English",idx=0,flipped=false;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem("lingua_pwa_words",JSON.stringify(words));renderWords();$("totalWords").textContent=words.length}
+function show(page){document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id===page));document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===page));if(page==="courses")renderCourses();if(page==="vocab")renderWords();if(page==="review")renderFlash()}
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>show(b.dataset.page));
+document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>show(b.dataset.jump));
+document.querySelectorAll("[data-trackjump]").forEach(b=>b.onclick=()=>{track=b.dataset.trackjump;show("courses")});
+document.querySelectorAll("[data-track]").forEach(b=>b.onclick=()=>{track=b.dataset.track;renderCourses()});
+function renderCourses(){$("courseList").innerHTML="<div class='card'><div class='ey'>"+track.toUpperCase()+" LEARNING PATH</div>"+courses[track].map((x,i)=>"<div class='word'><span class='tag'>"+x[0]+"</span><p><b>"+(i+1)+". "+x[1]+"</b></p></div>").join("")+"</div>"}
+$("addWord").onclick=()=>{let w=$("word").value.trim(),m=$("meaning").value.trim();if(!w||!m){alert("Enter a word and its meaning.");return}words.unshift({lang:$("vLang").value,word:w,meaning:m,pron:$("pron").value,example:$("example").value});["word","meaning","pron","example"].forEach(x=>$(x).value="");save()};
+function renderWords(){if(!$("wordList"))return;let a=words.filter(w=>w.lang===$("vLang").value);$("wordList").innerHTML=a.length?a.map(w=>"<div class='word'><b>"+escapeHtml(w.word)+"</b><p>"+escapeHtml(w.meaning)+"</p><small class='muted'>"+escapeHtml(w.pron||"")+" · "+escapeHtml(w.example||"")+"</small></div>").join(""):"<p class='muted'>No saved words in this language yet.</p>"}
+function escapeHtml(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("vLang").onchange=renderWords;
+function cards(){return words.filter(w=>w.lang===$("rLang").value)}
+function renderFlash(){let a=cards();if(!a.length){$("flashWord").textContent="No words yet";$("flashHint").textContent="Add vocabulary first.";return}idx=(idx+a.length)%a.length;let w=a[idx];$("flashWord").textContent=flipped?w.meaning:w.word;$("flashSide").textContent=flipped?"MEANING":"WORD";$("flashHint").textContent=flipped?(w.example||"Tap to flip back"):(w.pron||"Think of the meaning, then flip");}
+$("flip").onclick=()=>{flipped=!flipped;renderFlash()};$("flash").onclick=()=>{flipped=!flipped;renderFlash()};$("next").onclick=()=>{idx++;flipped=false;renderFlash()};$("prev").onclick=()=>{idx--;flipped=false;renderFlash()};$("rLang").onchange=()=>{idx=0;flipped=false;renderFlash()};
+$("export").onclick=()=>{let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(words,null,2)],{type:"application/json"}));a.href=u;a.download="lingua-vocabulary-backup.json";a.click();URL.revokeObjectURL(u)};
+async function status(){let online=navigator.onLine;$("offlineStatus").textContent=online?"Online · ready to cache for offline use":"Offline · cached app can still be used";$("homeStatus").textContent=online?"Online":"Offline"}
+window.addEventListener("online",status);window.addEventListener("offline",status);status();save();
+$("cacheNow").onclick=async()=>{if(!("serviceWorker"in navigator)){$("cacheMessage").textContent="Service workers are not supported in this browser.";return}try{let reg=await navigator.serviceWorker.register("./sw.js");await navigator.serviceWorker.ready;$("cacheMessage").textContent="Offline cache is being prepared. Keep this page open until installation completes.";if(reg.active)$("cacheMessage").textContent="Service worker active. App resources are cached for offline use."; }catch(e){$("cacheMessage").textContent="Could not register offline support. Make sure the site is hosted over HTTPS.";}}
+if("serviceWorker"in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body></html>
