@@ -1,0 +1,4 @@
+LINGUA 2.0 Phase 1 Foundation
+Includes responsive dashboard, English/Japanese/Korean entry pages, English course maps, local vocabulary and flashcards, starter quiz, notebook, JSON import/export, PWA manifest and service-worker app-shell caching.
+Not yet included: full lesson libraries/question banks, live embedded AI (requires secure backend and internet), PDF/DOCX/XLSX extraction, speech recognition/audio library, cloud sync.
+Safety: export current live-site data before replacing anything. This version uses localStorage key lingua_allinone_v2. Older backups may need conversion. Test before deployment.
