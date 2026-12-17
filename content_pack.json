@@ -1,102 +1,1752 @@
 {
-  "pack_id": "lingua-content-1.4",
-  "title": "LINGUA Ultimate 1.4 — Language, Business, Entertainment & Daily News",
-  "locale": "zh-TW",
-  "description": "可匯入型教材資料包；包含英文進階詞彙、日韓追星與旅遊語言、主題閱讀、產業案例，以及每日英文新聞閱讀單元。新聞課文為教學改寫，不是新聞原文。",
-  "english_vocabulary": [
-    {"word":"viable","pos":"adj.","meaning":"可行的；有生存／發展可能的","collocations":["a viable option","a commercially viable business model","financially viable"],"example":"The company is looking for a viable way to enter the Japanese market.","translation":"該公司正在尋找進入日本市場的可行方式。","note":"常用於商業、政策、計畫評估；不等於 merely possible，通常暗示實際上可執行。"},
-    {"word":"constitute","pos":"v.","meaning":"構成；組成；被視為","collocations":["constitute a major challenge","constitute the majority","constitute evidence"],"example":"International fans constitute a growing share of the group's audience.","translation":"國際粉絲構成該團體日益增加的一部分受眾。","note":"主詞通常是構成整體的部分；constitute ≈ make up。"},
-    {"word":"derive","pos":"v.","meaning":"源自；取得；推導","collocations":["derive from","derive benefits from","derive meaning from"],"example":"The brand derives much of its value from a strong fan community.","translation":"這個品牌的價值很大一部分來自強大的粉絲社群。","note":"derive A from B；A derives from B。"},
-    {"word":"diminish","pos":"v.","meaning":"減少；削弱；降低重要性","collocations":["diminish the impact","diminish in value","diminish public trust"],"example":"Poor localization may diminish the appeal of a drama in overseas markets.","translation":"在地化不足可能削弱戲劇在海外市場的吸引力。","note":"可指數量、影響力、價值或信任下降。"},
-    {"word":"perceive","pos":"v.","meaning":"察覺；理解；看待","collocations":["be perceived as","perceive a threat","perceive the brand as reliable"],"example":"Consumers may perceive the campaign as authentic rather than commercial.","translation":"消費者可能認為這場宣傳真誠，而非只是商業操作。","note":"常見被動式 be perceived as + N/adj.。"},
-    {"word":"yield","pos":"v./n.","meaning":"產生；帶來；屈服；收益／產出","collocations":["yield results","yield benefits","a high yield","yield to pressure"],"example":"A long-term partnership may yield better results than a one-off advertisement.","translation":"長期合作可能比一次性的廣告帶來更好的成果。","note":"商業語境常表示產生結果；金融語境 yield 可作名詞表示殖利率。"},
-    {"word":"allocate","pos":"v.","meaning":"分配；配置","collocations":["allocate resources to","allocate a budget for","allocate time"],"example":"The agency allocated more of its budget to short-form video ads.","translation":"該經紀公司將更多預算分配給短影音廣告。"},
-    {"word":"retain","pos":"v.","meaning":"保留；留住","collocations":["retain customers","retain control","retain its popularity"],"example":"A streaming service must offer fresh content to retain subscribers.","translation":"串流服務必須提供新內容以留住訂閱者。"},
-    {"word":"facilitate","pos":"v.","meaning":"促進；使更容易","collocations":["facilitate communication","facilitate access to","facilitate trade"],"example":"Subtitles facilitate access to foreign-language programmes.","translation":"字幕讓觀眾更容易接觸外語節目。"},
-    {"word":"undermine","pos":"v.","meaning":"逐漸削弱；損害","collocations":["undermine trust","undermine confidence","undermine a strategy"],"example":"Inconsistent pricing can undermine fans' trust in a ticketing platform.","translation":"價格不一致可能損害粉絲對售票平台的信任。"},
-    {"word":"compelling","pos":"adj.","meaning":"引人注目的；令人信服的","collocations":["a compelling story","compelling evidence","a compelling reason"],"example":"A compelling storyline can encourage viewers to recommend a series.","translation":"引人入勝的故事線能促使觀眾推薦一部影集。"},
-    {"word":"substantial","pos":"adj.","meaning":"大量的；重大的；可觀的","collocations":["substantial investment","substantial growth","a substantial proportion"],"example":"The tour generated substantial revenue for local businesses.","translation":"這場巡演為當地企業帶來可觀收入。"},
-    {"word":"fluctuate","pos":"v.","meaning":"波動；起伏","collocations":["fluctuate significantly","prices fluctuate","exchange rates fluctuate"],"example":"Ticket prices and travel costs may fluctuate with demand.","translation":"票價與旅費可能隨需求波動。"},
-    {"word":"disseminate","pos":"v.","meaning":"散播；傳播（資訊／知識）","collocations":["disseminate information","widely disseminate","disseminate content"],"example":"Social platforms allow entertainment companies to disseminate promotional content rapidly.","translation":"社群平台讓娛樂公司能快速傳播宣傳內容。"},
-    {"word":"consecutive","pos":"adj.","meaning":"連續的；接連的","collocations":["three consecutive shows","consecutive years","consecutive days"],"example":"The artist added two consecutive concert dates after tickets sold out.","translation":"門票售罄後，藝人加開了連續兩天的演唱會。"},
-    {"word":"sustain","pos":"v.","meaning":"維持；支撐；承受","collocations":["sustain growth","sustain interest","sustain a business"],"example":"A company needs a loyal audience to sustain long-term growth.","translation":"公司需要忠實受眾才能維持長期成長。"},
-    {"word":"exposure","pos":"n.","meaning":"曝光；接觸；暴露","collocations":["gain exposure","media exposure","international exposure"],"example":"The collaboration gave the group valuable exposure in Southeast Asia.","translation":"這次合作讓該團體在東南亞獲得珍貴曝光。"},
-    {"word":"convert","pos":"v.","meaning":"轉換；使轉變；轉換成（顧客／訂閱者）","collocations":["convert interest into sales","convert viewers into subscribers","convert currency"],"example":"The platform uses exclusive clips to convert casual viewers into subscribers.","translation":"該平台利用獨家片段將一般觀眾轉化為訂閱者。"},
-    {"word":"transparent","pos":"adj.","meaning":"透明的；公開清楚的","collocations":["transparent pricing","transparent process","remain transparent"],"example":"Fans expect a transparent lottery system for concert tickets.","translation":"粉絲期待演唱會門票抽選制度透明。"},
-    {"word":"diversify","pos":"v.","meaning":"使多樣化；分散風險","collocations":["diversify its markets","diversify revenue streams","diversify investments"],"example":"The agency diversified its revenue streams through merchandise and licensing.","translation":"該經紀公司透過周邊商品與授權使收入來源多樣化。"}
-  ],
-  "japanese": {
-    "vocabulary": [
-      {"term":"抽選（ちゅうせん）","meaning":"抽選；抽籤","example":"チケットの抽選に申し込みました。","translation":"我報名參加門票抽選了。"},
-      {"term":"当選（とうせん）","meaning":"抽中；中選","example":"第一希望の公演に当選しました。","translation":"我抽中了第一志願的場次。"},
-      {"term":"落選（らくせん）","meaning":"落選；沒抽中","example":"残念ながら、今回は落選しました。","translation":"很可惜，這次沒有抽中。"},
-      {"term":"本人確認（ほんにんかくにん）","meaning":"本人身分確認","example":"入場時に本人確認書類が必要です。","translation":"入場時需要身分證明文件。"},
-      {"term":"発券（はっけん）","meaning":"取票；出票","example":"電子チケットは前日に発券されます。","translation":"電子票會在前一天出票。"},
-      {"term":"売り切れ（うりきれ）","meaning":"售罄","example":"追加公演のチケットも売り切れました。","translation":"加場的門票也售罄了。"},
-      {"term":"払い戻し（はらいもどし）","meaning":"退款","example":"公演中止の場合、払い戻しが行われます。","translation":"若演出取消，將會辦理退款。"},
-      {"term":"乗り換え（のりかえ）","meaning":"轉乘","example":"新宿駅で山手線に乗り換えてください。","translation":"請在新宿站轉乘山手線。"},
-      {"term":"同行者（どうこうしゃ）","meaning":"同行者","example":"同行者の情報も登録してください。","translation":"也請登記同行者的資料。"},
-      {"term":"本人名義（ほんにんめいぎ）","meaning":"本人名義","example":"チケットは本人名義で申し込んでください。","translation":"請以本人名義申請門票。"}
-    ],
-    "grammar": [
-      {"pattern":"〜ておく","meaning":"事先做好；先保持某狀態","formation":"動詞て形 + おく","example":"公演の前に、ホテルを予約しておきます。","translation":"演出前我會先訂好飯店。","note":"口語常縮約為 〜とく，例如予約しとく。"},
-      {"pattern":"〜ようになる","meaning":"變得會……；逐漸形成某種狀態","formation":"動詞辞書形／ない形 + ようになる","example":"日本語のアナウンスが少し聞き取れるようになりました。","translation":"我現在已經漸漸能聽懂一些日文廣播。"},
-      {"pattern":"〜ことになっている","meaning":"規定為……；安排為……","formation":"動詞辞書形／ない形 + ことになっている","example":"入場時は身分証を提示することになっています。","translation":"規定入場時必須出示身分證。"},
-      {"pattern":"〜ばかりでなく〜も","meaning":"不僅……也……","formation":"普通形／名詞 + ばかりでなく + も","example":"このイベントは音楽ばかりでなく、ファッションも楽しめます。","translation":"這場活動不只有音樂，也能享受時尚。"}
-    ]
-  },
-  "korean": {
-    "vocabulary": [
-      {"term":"예매","pronunciation":"ye-mae","meaning":"預售；預約購票","example":"콘서트 티켓을 예매했어요.","translation":"我預購了演唱會門票。"},
-      {"term":"추첨","pronunciation":"chu-cheom","meaning":"抽選；抽籤","example":"팬클럽 선예매는 추첨으로 진행돼요.","translation":"粉絲俱樂部預售以抽選方式進行。"},
-      {"term":"당첨","pronunciation":"dang-cheom","meaning":"中選；抽中","example":"이벤트에 당첨됐어요.","translation":"我抽中了活動。"},
-      {"term":"낙첨","pronunciation":"nak-cheom","meaning":"未中選","example":"아쉽게도 이번 추첨에서 낙첨됐어요.","translation":"很可惜，這次抽選沒中。"},
-      {"term":"매진","pronunciation":"mae-jin","meaning":"售罄","example":"티켓이 5분 만에 매진됐어요.","translation":"門票五分鐘內就售罄了。"},
-      {"term":"환불","pronunciation":"hwan-bul","meaning":"退款","example":"취소하면 환불받을 수 있나요?","translation":"取消的話可以退款嗎？"},
-      {"term":"환승","pronunciation":"hwan-seung","meaning":"轉乘","example":"서울역에서 지하철로 환승하세요.","translation":"請在首爾站轉乘地鐵。"},
-      {"term":"본인 확인","pronunciation":"bon-in hwa-gin","meaning":"本人確認","example":"입장 전에 본인 확인을 합니다.","translation":"入場前會進行本人確認。"},
-      {"term":"취소표","pronunciation":"chwi-so-pyo","meaning":"取消票；退票釋出的票","example":"취소표가 나왔는지 확인해 보세요.","translation":"確認看看有沒有釋出取消票。"},
-      {"term":"현장 수령","pronunciation":"hyeon-jang su-ryeong","meaning":"現場領取","example":"티켓은 공연장에서 현장 수령할 수 있어요.","translation":"門票可以在演出會場現場領取。"}
-    ],
-    "grammar": [
-      {"pattern":"-(으)면서","meaning":"一邊……一邊……；同時……","formation":"有收音 + 으면서；無收音 + 면서","example":"음악을 들으면서 한국어를 공부해요.","translation":"我一邊聽音樂一邊學韓文。"},
-      {"pattern":"-기 때문에","meaning":"因為……所以……","formation":"動詞／形容詞詞幹 + 기 때문에；名詞 + 이기 때문에","example":"티켓이 매진됐기 때문에 추가 공연을 기다리고 있어요.","translation":"因為門票售罄，所以我正在等加場。"},
-      {"pattern":"-(으)ㄹ 수 있다/없다","meaning":"能／不能……","formation":"有收音 + 을 수 있다；無收音 + ㄹ 수 있다","example":"모바일 티켓으로 입장할 수 있어요.","translation":"可以用手機票券入場。"},
-      {"pattern":"-아/어 보다","meaning":"試著做……；曾經做過……","formation":"動詞詞幹 + 아/어 보다","example":"공식 예매 사이트에서 확인해 보세요.","translation":"請試著在官方售票網站確認。"}
-    ]
-  },
-  "readings": [
-    {"id":"R01","title":"How Global Brands Adapt to Local Markets","level":"B2","topic":"international_marketing","passage":"A global brand cannot assume that a successful campaign will work equally well in every country. Consumer habits, cultural references and purchasing power differ across markets. Companies therefore adapt their messages, product features and distribution channels while keeping a consistent brand identity. Effective localization is not simply translation. It requires research into local expectations and a willingness to adjust decisions based on evidence. When a campaign feels relevant to local consumers, it is more likely to build trust and generate sustainable demand.","vocabulary":[["assume","假設；認為"],["purchasing power","購買力"],["distribution channel","通路"],["localization","在地化"],["relevant","切合需求的；相關的"],["sustainable demand","可持續的需求"]],"questions":[{"q":"Why should companies adapt their campaigns?","options":["All countries have identical consumers.","Markets differ in habits, culture and purchasing power.","Translation is always too expensive.","Brand identity should be removed."],"answer":1,"explanation":"文章指出各市場的消費習慣、文化參照與購買力不同，因此需要調整。"},{"q":"According to the passage, localization involves more than what?","options":["Distribution","Translation","Research","Product design"],"answer":1,"explanation":"文中明確指出 effective localization is not simply translation。"}]},
-    {"id":"R02","title":"The Economics Behind a Global Concert Tour","level":"B2","topic":"tour_economics","passage":"A major concert tour creates value far beyond ticket sales. Visitors may spend money on hotels, restaurants, transportation and merchandise. Local businesses can benefit from this temporary increase in demand, while cities may gain international exposure through media coverage. However, the economic impact is not distributed evenly. High accommodation costs, transport congestion and event-related expenses can place pressure on residents. A careful assessment should therefore consider both revenue and social costs rather than treating a sold-out show as an automatic benefit for everyone.","vocabulary":[["beyond","超出"],["merchandise","周邊商品"],["temporary","暫時的"],["distributed evenly","平均分配"],["congestion","壅塞"],["assessment","評估"]],"questions":[{"q":"Which is an indirect economic effect of a concert tour?","options":["Hotel and restaurant spending","The artist's set list","The stage costume","The length of a song"],"answer":0,"explanation":"觀眾在住宿與餐飲上的消費屬於門票以外的間接經濟效益。"},{"q":"What does the author warn readers not to assume?","options":["Every tour sells merchandise.","A sold-out show benefits everyone automatically.","Visitors use transportation.","Cities receive media coverage."],"answer":1,"explanation":"文章最後提醒不能把完售直接視為所有居民都受益。"}]},
-    {"id":"R03","title":"Streaming Platforms and the Value of Discovery","level":"B2-C1","topic":"streaming","passage":"Streaming platforms compete not only by acquiring popular titles but also by helping users discover content they might otherwise overlook. Recommendation systems can increase viewing time and improve retention, yet they may also narrow exposure if users repeatedly receive similar suggestions. For international programmes, subtitles, dubbing and thoughtful promotion can reduce entry barriers. The strategic challenge is to balance personalization with diversity: a platform must make content feel accessible without limiting audiences to familiar choices.","vocabulary":[["acquire","取得；收購"],["overlook","忽略"],["retention","留存率"],["exposure","接觸；曝光"],["entry barrier","進入門檻"],["personalization","個人化"]],"questions":[{"q":"What is one possible downside of recommendation systems?","options":["They eliminate subtitles.","They may repeatedly show similar content.","They prevent users from watching popular titles.","They always reduce viewing time."],"answer":1,"explanation":"文章指出推薦系統可能讓使用者反覆接觸相似內容，縮小內容曝光範圍。"}]},
-    {"id":"R04","title":"Exchange Rates and the Entertainment Business","level":"B2","topic":"foreign_exchange","passage":"Exchange-rate movements affect the cost of international tours and media distribution. If a local currency weakens against the currency used to pay overseas suppliers, venue rental, equipment and licensing may become more expensive. Organizers may respond by adjusting ticket prices, reducing costs or renegotiating contracts. Yet raising prices can weaken demand, especially among price-sensitive fans. Currency risk is therefore not merely a finance issue; it can shape marketing decisions and the accessibility of cultural events.","vocabulary":[["movement","變動"],["weaken","貶值；削弱"],["supplier","供應商"],["licensing","授權"],["renegotiate","重新協商"],["price-sensitive","對價格敏感的"]],"questions":[{"q":"Why might a weaker local currency raise tour costs?","options":["Overseas expenses require more local currency.","Fans stop using social media.","Venues become smaller.","Artists cancel all contracts."],"answer":0,"explanation":"若外幣計價成本不變，本幣貶值時就需要更多本幣才能支付。"}]},
-    {"id":"R05","title":"Building Effective Cross-Cultural Teams","level":"B2-C1","topic":"cross_cultural_management","passage":"Cross-cultural teams bring different perspectives, networks and problem-solving styles. These differences can improve creativity, but they may also create misunderstandings about deadlines, feedback and decision-making. Strong teams make expectations explicit, invite clarification and avoid treating one communication style as universal. Managers should establish shared goals while allowing room for local practices. Cultural awareness is most useful when it leads to practical adjustments rather than stereotypes about how people from a particular country behave.","vocabulary":[["perspective","觀點"],["misunderstanding","誤解"],["explicit","明確的"],["universal","普遍適用的"],["stereotype","刻板印象"],["adjustment","調整"]],"questions":[{"q":"What is the central recommendation?","options":["Assume everyone communicates alike.","Avoid all cultural differences.","Make expectations clear and adapt without stereotyping.","Let one culture control every decision."],"answer":2,"explanation":"作者主張明確溝通、容許在地做法，並避免刻板印象。"}]},
-    {"id":"R06","title":"Why Localization Matters in Entertainment Marketing","level":"B2","topic":"entertainment_marketing","passage":"When an entertainment company enters a new market, it must decide which parts of its identity should remain consistent and which should be adapted. A campaign may use local-language captions, region-specific media partners and culturally relevant event formats. At the same time, excessive adaptation can make a brand appear inconsistent. Successful localization therefore depends on understanding the audience, testing messages and maintaining a clear connection to the original creative identity.","vocabulary":[["region-specific","特定地區的"],["culturally relevant","符合文化脈絡的"],["excessive","過度的"],["inconsistent","不一致的"],["creative identity","創作識別"],["maintain","維持"]],"questions":[{"q":"What balance should a company maintain?","options":["No adaptation and no brand identity","Local relevance and a recognizable original identity","Only low prices","Only global advertising"],"answer":1,"explanation":"成功在地化需要符合當地受眾，同時維持原本的創作識別。"}]}
-  ],
-  "industry_cases": [
-    {"id":"C01","title":"A Korean Content Brand Enters Taiwan","type":"market_entry_case","brief":"一家韓國內容品牌計畫在台灣推出新節目與周邊商品。它必須評估字幕與配音、社群平台、合作媒體、定價、付款方式及粉絲活動。","analysis_framework":["市場需求：受眾年齡、收視習慣、粉絲社群規模","產品在地化：繁體中文字幕、用語、文化脈絡","通路策略：串流平台、社群、實體快閃店","定價與匯率：授權成本、進口成本、消費者可負擔性","成效指標：觀看完成率、轉換率、回購率、社群互動"],"discussion":"品牌應該先與台灣平台合作，還是先經營自有社群？請比較成本、觸及與資料自主權。"},
-    {"id":"C02","title":"Promoting a Japanese Concert in Taiwan","type":"concert_marketing_case","brief":"日本藝人宣布台灣演唱會。主辦單位需要設計售票資訊、粉絲會員預售、抽選規則、交通資訊與現場體驗。","analysis_framework":["受眾分層：核心粉絲、一般聽眾、海外粉絲","資訊透明：票價、抽選、本人確認、退票規則","宣傳節奏：預告、售票公告、倒數、演出後內容","風險管理：黃牛、系統流量、匯率、交通與場館限制","成效指標：售票速度、轉換率、客服量、滿意度"],"discussion":"如何兼顧核心粉絲公平性與一般觀眾購票機會？"},
-    {"id":"C03","title":"A Streaming Platform's Release Strategy","type":"distribution_case","brief":"串流平台取得一部日韓影集的海外發行權，必須決定同步上架或分區上架、字幕與配音投資、宣傳預算及推薦策略。","analysis_framework":["發行模式：全球同步、分區分批、週更或一次上架","在地化：字幕品質、配音、文化註解","行銷：預告片、演員訪談、社群短影音","平台策略：推薦曝光、首頁版位、會員留存","績效指標：首週觀看、完播率、續訂率、海外市場滲透"],"discussion":"全球同步上架是否一定比分區發行更有利？請從行銷、成本和盜版風險分析。"}
-  ],
-  "daily_english_news": {
-    "module_name":"Daily English News Reading",
-    "frequency":"每日一篇；每日更新需要連網取得當日新聞，離線可閱讀已下載的文章。",
-    "lesson_format":["Headline + date + source","150–220-word English learning adaptation","Traditional Chinese summary","8–12 vocabulary items with collocations","3 comprehension questions","1 inference or critical-thinking question","2 sentence patterns","60–100-word English response prompt","Source link and publication date"],
-    "sample_issue": {
-      "date":"2026-12-16/17",
-      "topic":"Social media platforms introduce stronger safety controls for teenage users",
-      "source_headline":"Meta launches teen safety controls for Instagram and Facebook in the US",
-      "source_note":"以下英文段落為依據新聞標題與可查證報導方向撰寫的教學改寫，不是 Reuters 原文，也不補寫未經來源確認的具體功能細節。正式每日新聞課應連結原始報導並在更新時重新核對。",
-      "source_url":"https://www.reuters.com/",
-      "passage":"Social media companies are facing growing pressure to make their platforms safer for younger users. Recent coverage of new teen safety controls at Meta highlights a wider debate about how technology firms should balance user engagement with online well-being. For businesses, the issue is not only a matter of public relations. Safety policies can influence product design, parental trust, regulatory scrutiny and a platform's long-term reputation. However, introducing new controls does not automatically solve every problem. Their effectiveness depends on how clearly they are explained, whether young users can understand them and how consistently they are applied. The broader challenge is to create digital spaces that remain useful and engaging without placing growth ahead of user protection.",
-      "chinese_summary":"社群平台面臨提升青少年使用安全的壓力。新安全措施引發一項更廣泛的討論：科技公司如何在使用者參與度與網路福祉之間取得平衡。安全政策也會影響產品設計、家長信任、監管審查與企業聲譽；但政策是否有效，仍取決於說明是否清楚、使用者是否理解，以及平台是否持續落實。",
-      "vocabulary":[["face pressure","面臨壓力"],["user engagement","使用者參與度"],["online well-being","網路福祉"],["public relations","公共關係"],["regulatory scrutiny","監管審查"],["long-term reputation","長期聲譽"],["effectiveness","有效性"],["consistently","持續一致地"],["place A ahead of B","把A置於B之前"],["user protection","使用者保護"]],
-      "questions":[{"q":"What is the central issue discussed in the passage?","options":["How platforms can remove all advertising","How firms can balance engagement with teen safety","How to increase screen time","How to replace parental guidance"],"answer":1,"explanation":"文章核心是平台如何在使用者參與度與青少年安全之間取得平衡。"},{"q":"According to the passage, why are safety policies important to businesses?","options":["They only affect graphic design.","They can influence trust, regulation and reputation.","They guarantee higher revenue.","They eliminate the need for product development."],"answer":1,"explanation":"文章明確列出產品設計、家長信任、監管審查與長期聲譽。"},{"q":"What does 'Their effectiveness' refer to?","options":["The companies' profits","The safety controls or policies","The users' ages","The news reports"],"answer":1,"explanation":"代名詞 Their 指前句的 new controls / safety policies。"}],
-      "critical_question":"Should social media companies be responsible for protecting teenage users, or should parents bear most of the responsibility? Give one reason and one example.",
-      "writing_task":"In 60–100 words, explain why online safety should be considered part of a technology company's business strategy.",
-      "source_reference":"Meta teen-safety controls were reported in Reuters coverage dated December 16, 2026. The learning passage above is an original educational adaptation, not a quotation or full report.",
-      "source_search_reference":"turn433772search17"
+  "title": "LINGUA Ultimate 1.2 Content Expansion",
+  "version": "1.2",
+  "created": "2026-12-17",
+  "description": "Structured supplementary content pack. It is a standalone data pack, not an automatic update to the live website.",
+  "vocabulary": [
+    {
+      "language": "en",
+      "term": "allocate",
+      "meaning": "v. 分配；撥出",
+      "example": "The company allocated more funds to market research.",
+      "usage": "allocate resources/funds/time; be allocated to",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "ambiguous",
+      "meaning": "adj. 模稜兩可的；不明確的",
+      "example": "The contract contains an ambiguous clause.",
+      "usage": "ambiguous wording/statement; remain ambiguous",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "compelling",
+      "meaning": "adj. 引人注目的；令人信服的",
+      "example": "The report provides compelling evidence of changing consumer habits.",
+      "usage": "compelling evidence/reason/argument",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "comprehensive",
+      "meaning": "adj. 全面的；詳盡的",
+      "example": "The course offers a comprehensive introduction to international trade.",
+      "usage": "comprehensive analysis/review/coverage",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "consecutive",
+      "meaning": "adj. 連續的",
+      "example": "Sales increased for three consecutive quarters.",
+      "usage": "consecutive days/years/quarters",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "constitute",
+      "meaning": "v. 構成；被視為",
+      "example": "Small businesses constitute a large part of the local economy.",
+      "usage": "constitute a threat/majority; be constituted of",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "controversial",
+      "meaning": "adj. 有爭議的",
+      "example": "The proposal remains controversial among residents.",
+      "usage": "controversial issue/decision/figure",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "derive",
+      "meaning": "v. 得到；源自",
+      "example": "The brand derives much of its value from customer trust.",
+      "usage": "derive A from B; derive pleasure/benefit from",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "diminish",
+      "meaning": "v. 減少；削弱",
+      "example": "Repeated delays may diminish public confidence.",
+      "usage": "diminish the impact/importance/role of",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "disclose",
+      "meaning": "v. 揭露；透露",
+      "example": "The firm refused to disclose the details of the deal.",
+      "usage": "disclose information/secrets; disclose that",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "distinctive",
+      "meaning": "adj. 獨特的；有辨識度的",
+      "example": "The campaign has a distinctive visual identity.",
+      "usage": "distinctive feature/style/voice",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "diverse",
+      "meaning": "adj. 多元的；不同的",
+      "example": "The platform attracts a diverse audience.",
+      "usage": "diverse backgrounds/interests/markets",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "eliminate",
+      "meaning": "v. 消除；排除",
+      "example": "The new system helps eliminate unnecessary steps.",
+      "usage": "eliminate errors/risk/waste",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "emerge",
+      "meaning": "v. 浮現；出現；嶄露頭角",
+      "example": "A new trend has emerged among younger consumers.",
+      "usage": "emerge as a leader; emerge from",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "enhance",
+      "meaning": "v. 提升；增強",
+      "example": "Subtitles can enhance viewers’ understanding.",
+      "usage": "enhance efficiency/reputation/experience",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "exceed",
+      "meaning": "v. 超過；勝過",
+      "example": "The final cost exceeded the original estimate.",
+      "usage": "exceed expectations/limits/budget",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "explicit",
+      "meaning": "adj. 明確的；清楚表達的",
+      "example": "The instructions should be explicit about the deadline.",
+      "usage": "explicit permission/statement; make explicit",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "feasible",
+      "meaning": "adj. 可行的",
+      "example": "We need to determine whether the plan is financially feasible.",
+      "usage": "financially/technically feasible; feasible option",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "fluctuate",
+      "meaning": "v. 波動；起伏",
+      "example": "Exchange rates fluctuate in response to market conditions.",
+      "usage": "fluctuate considerably; prices/demand fluctuate",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "generate",
+      "meaning": "v. 產生；創造",
+      "example": "The campaign generated considerable online discussion.",
+      "usage": "generate revenue/interest/ideas",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "implement",
+      "meaning": "v. 實施；執行",
+      "example": "The school will implement a new assessment system.",
+      "usage": "implement a policy/strategy/plan",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "incentive",
+      "meaning": "n. 誘因；獎勵",
+      "example": "Discounts can provide an incentive for first-time buyers.",
+      "usage": "financial incentive; offer/provide an incentive",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "inevitable",
+      "meaning": "adj. 不可避免的",
+      "example": "Some degree of cultural adjustment is inevitable.",
+      "usage": "inevitable change/consequence; seem inevitable",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "infrastructure",
+      "meaning": "n. 基礎建設；基礎設施",
+      "example": "Reliable digital infrastructure supports remote work.",
+      "usage": "transport/digital infrastructure",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "innovative",
+      "meaning": "adj. 創新的",
+      "example": "The startup is known for its innovative approach to design.",
+      "usage": "innovative solution/approach/product",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "integrate",
+      "meaning": "v. 整合；使融入",
+      "example": "The company plans to integrate local talent into its global teams.",
+      "usage": "integrate A into/with B",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "interpret",
+      "meaning": "v. 詮釋；口譯；理解",
+      "example": "The same advertisement may be interpreted differently across cultures.",
+      "usage": "interpret data/a message; interpret A as B",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "justify",
+      "meaning": "v. 證明……有道理；為……辯護",
+      "example": "The benefits do not justify the additional expense.",
+      "usage": "justify a decision/cost/action",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "legitimate",
+      "meaning": "adj. 合法的；正當的",
+      "example": "Consumers have legitimate concerns about data privacy.",
+      "usage": "legitimate concern/reason/business",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "maintain",
+      "meaning": "v. 維持；主張",
+      "example": "The brand struggles to maintain a consistent image.",
+      "usage": "maintain standards/relationships; maintain that",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "modify",
+      "meaning": "v. 修改；調整",
+      "example": "The product was modified to suit local preferences.",
+      "usage": "modify a plan/behavior/design",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "notable",
+      "meaning": "adj. 值得注意的；顯著的",
+      "example": "One notable feature is the service’s flexible pricing.",
+      "usage": "notable achievement/difference/exception",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "obtain",
+      "meaning": "v. 獲得；取得",
+      "example": "Applicants must obtain permission before using the images.",
+      "usage": "obtain approval/information/access",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "perceive",
+      "meaning": "v. 察覺；認為",
+      "example": "Customers may perceive the price as unfair.",
+      "usage": "perceive A as B; be perceived as",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "persistent",
+      "meaning": "adj. 持續的；堅持不懈的",
+      "example": "Persistent effort is essential when learning a language.",
+      "usage": "persistent problem/effort/demand",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "potential",
+      "meaning": "adj./n. 潛在的；潛力",
+      "example": "The market has considerable potential for growth.",
+      "usage": "potential customer/risk; fulfill potential",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "precise",
+      "meaning": "adj. 精確的；明確的",
+      "example": "The survey requires precise definitions of each category.",
+      "usage": "precise measurement/ wording/location",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "priority",
+      "meaning": "n. 優先事項",
+      "example": "Customer safety should remain the company’s top priority.",
+      "usage": "top/high priority; give priority to",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "proportion",
+      "meaning": "n. 比例；部分",
+      "example": "A growing proportion of viewers watch programs online.",
+      "usage": "a large/small proportion of",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "prospective",
+      "meaning": "adj. 預期的；潛在的",
+      "example": "The company held a briefing for prospective investors.",
+      "usage": "prospective buyer/student/investor",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "rational",
+      "meaning": "adj. 理性的；合理的",
+      "example": "A rational decision should be based on reliable evidence.",
+      "usage": "rational choice/decision; rationally",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "relevant",
+      "meaning": "adj. 相關的；切題的",
+      "example": "Please include only information relevant to the research question.",
+      "usage": "relevant to; directly/highly relevant",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "reliable",
+      "meaning": "adj. 可靠的",
+      "example": "A reliable source should identify where its data came from.",
+      "usage": "reliable source/information/service",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "reluctant",
+      "meaning": "adj. 不情願的",
+      "example": "Some consumers are reluctant to share personal information.",
+      "usage": "be reluctant to do; reluctant participant",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "significant",
+      "meaning": "adj. 重要的；顯著的",
+      "example": "The policy had a significant effect on small exporters.",
+      "usage": "significant impact/change/role",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "subsequent",
+      "meaning": "adj. 隨後的；接下來的",
+      "example": "The initial launch was followed by subsequent improvements.",
+      "usage": "subsequent events/years/development",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "sufficient",
+      "meaning": "adj. 足夠的",
+      "example": "The sample is not sufficiently large to support that conclusion.",
+      "usage": "sufficient evidence/time/funds; sufficient for",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "sustain",
+      "meaning": "v. 維持；支撐",
+      "example": "A business must generate enough income to sustain its operations.",
+      "usage": "sustain growth/interest/operations",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "undergo",
+      "meaning": "v. 經歷；接受",
+      "example": "The company will undergo a major restructuring.",
+      "usage": "undergo change/training/treatment",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "valid",
+      "meaning": "adj. 有效的；合理的",
+      "example": "The argument is valid only if its assumptions are correct.",
+      "usage": "valid reason/point/contract",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "viable",
+      "meaning": "adj. 可行的；能成功運作的",
+      "example": "The team is searching for a viable alternative.",
+      "usage": "commercially/financially viable",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "whereas",
+      "meaning": "conj. 然而；反之",
+      "example": "Traditional media rely on scheduled broadcasts, whereas streaming offers flexibility.",
+      "usage": "用於對比兩個子句",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "yield",
+      "meaning": "v./n. 產生；收益；屈服",
+      "example": "The investment may yield long-term benefits.",
+      "usage": "yield results/profits; crop yield",
+      "tags": [
+        "GSAT",
+        "advanced"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "account for",
+      "meaning": "phr. 解釋；占（比例）",
+      "example": "Online sales account for nearly half of the store’s revenue.",
+      "usage": "account for a reason/percentage",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "bring about",
+      "meaning": "phr. 導致；帶來",
+      "example": "Technological advances have brought about major changes.",
+      "usage": "bring about change/reform",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "come across",
+      "meaning": "phr. 偶然遇見；給人印象",
+      "example": "The proposal may come across as unrealistic.",
+      "usage": "come across as + adj.",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "in light of",
+      "meaning": "phr. 鑑於；考量到",
+      "example": "In light of the new evidence, the team revised its conclusion.",
+      "usage": "in light of the fact that",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "rule out",
+      "meaning": "phr. 排除（可能性）",
+      "example": "The researchers cannot rule out other explanations.",
+      "usage": "rule out a possibility/option",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "en",
+      "term": "take into account",
+      "meaning": "phr. 把……納入考量",
+      "example": "A good strategy takes local customs into account.",
+      "usage": "take age/cost/culture into account",
+      "tags": [
+        "GSAT",
+        "phrase"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "予約（よやく）",
+      "meaning": "名詞／預約",
+      "example": "ライブのチケットを予約しました。",
+      "usage": "予約する：預約；ホテル・席・チケットと常搭配。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "抽選（ちゅうせん）",
+      "meaning": "名詞／抽選",
+      "example": "チケットは抽選で決まります。",
+      "usage": "抽選に申し込む：申請抽選；当選／落選要區分。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "当選（とうせん）",
+      "meaning": "名詞・する動詞／中選",
+      "example": "先行抽選に当選しました。",
+      "usage": "当選する；当選メール：中選通知。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "落選（らくせん）",
+      "meaning": "名詞・する動詞／落選",
+      "example": "残念ながら、今回は落選しました。",
+      "usage": "落選する；当選的相反詞。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "本人確認（ほんにんかくにん）",
+      "meaning": "名詞／本人身分確認",
+      "example": "入場時に本人確認があります。",
+      "usage": "本人確認書類：身分證明文件。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "入場（にゅうじょう）",
+      "meaning": "名詞・する動詞／入場",
+      "example": "開演の一時間前から入場できます。",
+      "usage": "入場する；入場口：入口。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "開演（かいえん）",
+      "meaning": "名詞・する動詞／開演",
+      "example": "開演時間は午後六時です。",
+      "usage": "開演時間與開場時間（開場）不同。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "終演（しゅうえん）",
+      "meaning": "名詞・する動詞／演出結束",
+      "example": "終演後、駅まで歩きました。",
+      "usage": "終演後：演出結束後。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "乗り換え（のりかえ）",
+      "meaning": "名詞／轉乘",
+      "example": "新宿駅で電車を乗り換えます。",
+      "usage": "乗り換える：轉乘；～で乗り換える。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "片道（かたみち）",
+      "meaning": "名詞／單程",
+      "example": "空港まで片道でいくらですか。",
+      "usage": "往復（おうふく）：來回。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "往復（おうふく）",
+      "meaning": "名詞・する動詞／往返",
+      "example": "往復切符を買いました。",
+      "usage": "往復切符：來回票。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "遅延（ちえん）",
+      "meaning": "名詞・する動詞／延誤",
+      "example": "事故のため、電車が遅延しています。",
+      "usage": "遅延証明書：延誤證明。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "確認（かくにん）",
+      "meaning": "名詞・する動詞／確認",
+      "example": "予約内容をもう一度確認してください。",
+      "usage": "確認する；ご確認ください為禮貌請求。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "変更（へんこう）",
+      "meaning": "名詞・する動詞／變更",
+      "example": "集合時間を変更できますか。",
+      "usage": "変更する；予定変更：行程變更。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "支払い（しはらい）",
+      "meaning": "名詞／付款",
+      "example": "支払いはクレジットカードでお願いします。",
+      "usage": "支払う：支付；現金払い：現金付款。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "売り切れ（うりきれ）",
+      "meaning": "名詞／售罄",
+      "example": "この商品は売り切れです。",
+      "usage": "売り切れる：賣完；在店鋪公告常見。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "限定（げんてい）",
+      "meaning": "名詞・する動詞／限定",
+      "example": "これは会場限定の商品です。",
+      "usage": "期間限定／数量限定：期間／數量限定。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "交換（こうかん）",
+      "meaning": "名詞・する動詞／交換",
+      "example": "友達と連絡先を交換しました。",
+      "usage": "交換する；交換留学：交換留學。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "応募（おうぼ）",
+      "meaning": "名詞・する動詞／應徵、申請",
+      "example": "イベントに応募しました。",
+      "usage": "応募する；応募条件：申請條件。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "締め切り（しめきり）",
+      "meaning": "名詞／截止日期",
+      "example": "申し込みの締め切りは金曜日です。",
+      "usage": "締め切りに間に合う：趕上截止期限。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "慣れる（なれる）",
+      "meaning": "動詞／習慣、適應",
+      "example": "日本語で話すことに少しずつ慣れてきました。",
+      "usage": "N／Vることに慣れる。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "比べる（くらべる）",
+      "meaning": "動詞／比較",
+      "example": "二つのプランを比べてみましょう。",
+      "usage": "AとBを比べる。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "間に合う（まにあう）",
+      "meaning": "動詞／趕得上",
+      "example": "電車に間に合いました。",
+      "usage": "時間・締切・電車に間に合う。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "見送る（みおくる）",
+      "meaning": "動詞／目送；暫緩",
+      "example": "今回は計画の変更を見送ります。",
+      "usage": "人を見送る／提案を見送る，依語境判斷。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "申し込む（もうしこむ）",
+      "meaning": "動詞／報名、申請",
+      "example": "公式サイトから申し込んでください。",
+      "usage": "イベント・試験・抽選に申し込む。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "お世話になる（おせわになる）",
+      "meaning": "慣用句／受照顧、承蒙關照",
+      "example": "留学中、先生に大変お世話になりました。",
+      "usage": "正式感謝表達；回信常用。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "〜ておく",
+      "meaning": "文法／事先做好",
+      "example": "旅行の前にホテルを予約しておきます。",
+      "usage": "事先完成準備；口語常縮為〜とく。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "〜ようになる",
+      "meaning": "文法／變得能夠、逐漸形成",
+      "example": "毎日練習して、漢字が読めるようになりました。",
+      "usage": "能力或狀態逐漸改變。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "〜ばかり",
+      "meaning": "文法／剛做完；盡是",
+      "example": "日本に来たばかりなので、まだ慣れていません。",
+      "usage": "Vたばかり：剛剛；Nばかり：盡是。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ja",
+      "term": "〜はずだ",
+      "meaning": "文法／理應、照理說",
+      "example": "地図によると、駅はこの近くにあるはずです。",
+      "usage": "根據資訊做合理推斷；否定為〜はずがない。",
+      "tags": [
+        "JLPT",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "예매",
+      "meaning": "名詞／預購、預訂",
+      "example": "콘서트 티켓을 예매했어요.",
+      "usage": "예매하다：預購票；티켓 예매。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "추첨",
+      "meaning": "名詞／抽籤",
+      "example": "티켓은 추첨으로 판매해요.",
+      "usage": "추첨에 당첨되다：抽選中選。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "당첨",
+      "meaning": "名詞／中選",
+      "example": "팬 이벤트에 당첨됐어요.",
+      "usage": "당첨되다：中選；낙첨／탈락依情境表未中選。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "본인 확인",
+      "meaning": "名詞／本人確認",
+      "example": "입장할 때 본인 확인이 필요해요.",
+      "usage": "신분증：身分證明文件。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "입장",
+      "meaning": "名詞／入場",
+      "example": "입장은 오후 다섯 시부터예요.",
+      "usage": "입장하다；입장권：入場券。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "매진",
+      "meaning": "名詞／售罄",
+      "example": "공연 티켓이 벌써 매진됐어요.",
+      "usage": "매진되다：售罄。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "취소",
+      "meaning": "名詞／取消",
+      "example": "예약을 취소하고 싶어요.",
+      "usage": "취소하다：取消；취소 수수료：取消手續費。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "변경",
+      "meaning": "名詞／變更",
+      "example": "예약 날짜를 변경할 수 있을까요?",
+      "usage": "변경하다：變更；일정 변경。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "환불",
+      "meaning": "名詞／退款",
+      "example": "환불 규정을 확인해 주세요.",
+      "usage": "환불하다／환불받다；환불 규정。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "환승",
+      "meaning": "名詞／轉乘",
+      "example": "다음 역에서 지하철을 환승하세요.",
+      "usage": "환승하다；환승역：轉乘站。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "왕복",
+      "meaning": "名詞／往返",
+      "example": "공항까지 왕복 요금이 얼마예요?",
+      "usage": "왕복표：來回票；편도：單程。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "지연",
+      "meaning": "名詞／延誤",
+      "example": "열차가 십 분 지연되고 있어요.",
+      "usage": "지연되다；운행 지연。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "신청",
+      "meaning": "名詞／申請",
+      "example": "온라인으로 신청할 수 있어요.",
+      "usage": "신청하다；신청 기간：申請期間。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "마감",
+      "meaning": "名詞／截止",
+      "example": "신청 마감은 이번 주 금요일이에요.",
+      "usage": "마감되다；마감일：截止日。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "교환학생",
+      "meaning": "名詞／交換學生",
+      "example": "내년에 한국으로 교환학생을 가고 싶어요.",
+      "usage": "교환학생 프로그램。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "현지화",
+      "meaning": "名詞／在地化",
+      "example": "해외 시장에서는 콘텐츠 현지화가 중요해요.",
+      "usage": "현지화 전략：在地化策略。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "성장하다",
+      "meaning": "動詞／成長",
+      "example": "이 회사는 해외 시장에서 빠르게 성장했어요.",
+      "usage": "빠르게／꾸준히 성장하다。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "비교하다",
+      "meaning": "動詞／比較",
+      "example": "두 제품의 가격과 품질을 비교해 보세요.",
+      "usage": "A와 B를 비교하다。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "익숙하다",
+      "meaning": "形容詞／熟悉、習慣",
+      "example": "아직 한국어 발음이 익숙하지 않아요.",
+      "usage": "N에 익숙하다；익숙해지다：逐漸習慣。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "부담스럽다",
+      "meaning": "形容詞／有負擔、令人感到壓力",
+      "example": "가격이 조금 부담스러워요.",
+      "usage": "비용／분위기／요구가 부담스럽다。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-(으)ㄹ 수 있다",
+      "meaning": "文法／能夠、可以",
+      "example": "앱에서 단어를 복습할 수 있어요.",
+      "usage": "받침有無決定으；없으면 ㄹ 수 있다。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-아/어 보다",
+      "meaning": "文法／試著做",
+      "example": "한국어로 직접 말해 보세요.",
+      "usage": "嘗試；過去經驗可用 -아/어 봤어요。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-(으)면서",
+      "meaning": "文法／一邊……一邊……",
+      "example": "음악을 들으면서 공부해요.",
+      "usage": "同一主語同時進行兩動作。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-기 때문에",
+      "meaning": "文法／因為",
+      "example": "시험이 있기 때문에 오늘은 일찍 잘 거예요.",
+      "usage": "前接動詞／形容詞詞幹；較明確的因果。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-(으)ㄴ/는 것 같다",
+      "meaning": "文法／好像、似乎",
+      "example": "이 방법이 더 효과적인 것 같아요.",
+      "usage": "現在動詞는；形容詞은/ㄴ；過去 은/ㄴ。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-(으)려고 하다",
+      "meaning": "文法／打算、準備",
+      "example": "주말에 도서관에 가려고 해요.",
+      "usage": "表意圖；後接行動計畫。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-아/어야 하다",
+      "meaning": "文法／必須",
+      "example": "신분증을 가져와야 해요.",
+      "usage": "義務；口語常見 -아/어야 돼요。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-지만",
+      "meaning": "文法／但是、雖然",
+      "example": "바쁘지만 매일 조금씩 공부해요.",
+      "usage": "連接相反或讓步內容。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-(으)ㄹ 때",
+      "meaning": "文法／……的時候",
+      "example": "모르는 단어가 나올 때 사전을 찾아요.",
+      "usage": "名詞 때；動詞／形容詞詞幹依收音變化。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
+    },
+    {
+      "language": "ko",
+      "term": "-아/어지다",
+      "meaning": "文法／變得……",
+      "example": "매일 연습해서 발음이 자연스러워졌어요.",
+      "usage": "形容詞變化；表示狀態改變。",
+      "tags": [
+        "TOPIK",
+        "practical"
+      ]
     }
-  },
-  "import_notes": ["此 JSON 是教材內容包，不是整站備份。匯入前請確認網站支援 content_pack 格式。", "每日新聞若要保持最新，需連線更新；不可把舊文章標示為今日新聞。", "新聞教學改寫與原始報導分開標示；正式版本應保留原始媒體、標題、日期與連結。"]
+  ],
+  "grammar": [
+    [
+      "倒裝句 Inversion",
+      "否定或限制副詞置於句首時，常將助動詞移到主詞前。",
+      "Rarely do consumers read every term before clicking “agree.”",
+      "Not until the data were reviewed did the team notice the error.",
+      "避免把所有句首副詞都誤判為倒裝；Only + 狀語置句首也常觸發倒裝。"
+    ],
+    [
+      "分詞構句 Participial clauses",
+      "主動常用 V-ing；被動常用 p.p.，主詞通常須與主句主詞一致。",
+      "Having compared the two markets, the team revised its plan.",
+      "Designed for beginners, the course focuses on practical communication.",
+      "懸垂分詞會造成邏輯主詞錯置。"
+    ],
+    [
+      "假設語氣 Conditionals",
+      "依真實性與時間選擇現在、過去或混合假設。",
+      "If the company had invested earlier, it might be more competitive now.",
+      "Were the budget larger, we could conduct a wider survey.",
+      "混合假設要分清 if 子句時間與結果時間。"
+    ],
+    [
+      "關係子句 Relative clauses",
+      "限定用來界定先行詞；非限定補充資訊，通常以逗號隔開。",
+      "The platform that launched last year has gained popularity.",
+      "The platform, which launched last year, has gained popularity.",
+      "that 通常不放在非限定關係子句中。"
+    ],
+    [
+      "同位語 Apposition",
+      "名詞片語補充說明前面的名詞。",
+      "The strategy, a combination of localization and digital promotion, proved effective.",
+      "The idea that culture shapes consumer behavior deserves further study.",
+      "同位語名詞子句與關係子句功能不同。"
+    ],
+    [
+      "平行結構 Parallelism",
+      "並列項目在文法形式上保持一致。",
+      "The program aims to improve accuracy, build confidence, and develop fluency.",
+      "The role involves planning campaigns, analyzing data, and coordinating teams.",
+      "not only…but also、either…or 兩側也要平行。"
+    ],
+    [
+      "名詞子句 Noun clauses",
+      "that、whether、疑問詞可引導名詞子句，整體作主詞、受詞或補語。",
+      "What matters most is whether the evidence supports the claim.",
+      "The report explains why the campaign failed.",
+      "間接問句使用直述語序，不使用疑問句倒裝。"
+    ],
+    [
+      "比較句型 Comparisons",
+      "比較對象須同類；可用倍數、the more…the more 等結構。",
+      "The new system is twice as efficient as the previous one.",
+      "The more consistently learners review, the better they retain vocabulary.",
+      "避免比較不同類別，或漏掉 than/as 的對應。"
+    ],
+    [
+      "使役與感官動詞 Causatives",
+      "make/let/have + O + 原形；get + O + to V；被動 make 常用 to V。",
+      "The coach made the students repeat the dialogue.",
+      "The students were made to repeat the dialogue.",
+      "make 的主動與被動結構不同。"
+    ],
+    [
+      "介系詞 + V-ing",
+      "介系詞後接名詞或動名詞；to 有時是介系詞，不是不定詞。",
+      "The company is committed to reducing waste.",
+      "She is looking forward to joining the exchange program.",
+      "be used to、object to、contribute to 中的 to 為介系詞。"
+    ],
+    [
+      "分裂句 Cleft sentences",
+      "It is/was…that/who 強調句中某個成分。",
+      "It was the lack of reliable data that delayed the project.",
+      "What learners need is regular feedback.",
+      "強調句不是一般關係子句，需確認句子完整性。"
+    ],
+    [
+      "情態動詞推測 Modals of deduction",
+      "must 表強烈肯定推測；may/might/could 表可能；can’t 表強烈否定推測。",
+      "The figures must have been calculated incorrectly.",
+      "The decline may reflect a change in consumer behavior.",
+      "must have p.p. 表對過去的推測，不等於必須做過。"
+    ],
+    [
+      "被動語態 Passive voice",
+      "受詞成為主詞，強調動作承受者或不明確的施事者。",
+      "The survey was conducted across three regions.",
+      "The results are expected to be released next month.",
+      "注意時態、助動詞與 be + p.p. 的一致。"
+    ],
+    [
+      "時態一致與時間線 Tense sequence",
+      "依事件先後、持續性與敘述視角選時態，不是機械式全部退一時。",
+      "By the time the interview began, the guests had arrived.",
+      "The company says it will expand after demand stabilizes.",
+      "時間副詞與事件順序是判斷關鍵。"
+    ],
+    [
+      "轉折與讓步 Concession",
+      "although/though 引導子句；despite/in spite of 後接名詞或 V-ing。",
+      "Although the campaign was expensive, it attracted new customers.",
+      "Despite facing strong competition, the brand retained its audience.",
+      "不可寫 although…but；despite 後不可直接接完整子句。"
+    ]
+  ],
+  "questions": [
+    {
+      "id": "Q001",
+      "prompt": "The proposal is not financially ______ because the expected revenue is too low.",
+      "options": [
+        "viable",
+        "ambiguous",
+        "consecutive",
+        "distinctive"
+      ],
+      "answer": "viable",
+      "explanation": "viable = 可行的；financially viable 是常見搭配。"
+    },
+    {
+      "id": "Q002",
+      "prompt": "The new policy may ______ public confidence if it is not explained clearly.",
+      "options": [
+        "diminish",
+        "obtain",
+        "allocate",
+        "interpret"
+      ],
+      "answer": "diminish",
+      "explanation": "diminish confidence = 削弱信心。"
+    },
+    {
+      "id": "Q003",
+      "prompt": "A growing ______ of consumers prefer mobile payment.",
+      "options": [
+        "proportion",
+        "priority",
+        "incentive",
+        "infrastructure"
+      ],
+      "answer": "proportion",
+      "explanation": "a proportion of = ……的比例。"
+    },
+    {
+      "id": "Q004",
+      "prompt": "The report does not ______ the reasons behind the sudden decline.",
+      "options": [
+        "account for",
+        "rule out",
+        "come across",
+        "bring about"
+      ],
+      "answer": "account for",
+      "explanation": "account for 可表示「解釋」或「占比例」。"
+    },
+    {
+      "id": "Q005",
+      "prompt": "The team is committed to ______ the customer experience.",
+      "options": [
+        "improve",
+        "improving",
+        "improved",
+        "improves"
+      ],
+      "answer": "improving",
+      "explanation": "be committed to 中 to 是介系詞，後接 V-ing。"
+    },
+    {
+      "id": "Q006",
+      "prompt": "Not until the final results were published ______ the scale of the problem.",
+      "options": [
+        "we understood",
+        "did we understand",
+        "we had understood",
+        "understood we"
+      ],
+      "answer": "did we understand",
+      "explanation": "Not until 置句首，主句倒裝。"
+    },
+    {
+      "id": "Q007",
+      "prompt": "______ by local customs, the campaign was redesigned for the Japanese market.",
+      "options": [
+        "Guiding",
+        "Guided",
+        "To guide",
+        "Guide"
+      ],
+      "answer": "Guided",
+      "explanation": "被動分詞片語作背景補充。"
+    },
+    {
+      "id": "Q008",
+      "prompt": "The more carefully data are checked, ______ the conclusion will be.",
+      "options": [
+        "the reliable",
+        "more reliable",
+        "the more reliable",
+        "most reliable"
+      ],
+      "answer": "the more reliable",
+      "explanation": "the + 比較級, the + 比較級。"
+    },
+    {
+      "id": "Q009",
+      "prompt": "The company refused to ______ details of the agreement.",
+      "options": [
+        "disclose",
+        "derive",
+        "sustain",
+        "exceed"
+      ],
+      "answer": "disclose",
+      "explanation": "disclose details/information = 揭露細節／資訊。"
+    },
+    {
+      "id": "Q010",
+      "prompt": "The same message can be ______ differently by audiences in different cultures.",
+      "options": [
+        "perceived",
+        "allocated",
+        "constituted",
+        "generated"
+      ],
+      "answer": "perceived",
+      "explanation": "be perceived as / be perceived differently。"
+    },
+    {
+      "id": "Q011",
+      "prompt": "「我剛到日本，還不太習慣這裡的生活。」最自然的日文是：",
+      "options": [
+        "日本に来たばかりで、まだ生活に慣れていません。",
+        "日本に来るばかりで、まだ生活を慣れません。",
+        "日本に来たところで、生活を慣れません。"
+      ],
+      "answer": "日本に来たばかりで、まだ生活に慣れていません。",
+      "explanation": "Vたばかり表示剛做完；Nに慣れる表示習慣某事。"
+    },
+    {
+      "id": "Q012",
+      "prompt": "「我想先確認一下預約內容。」日文應選：",
+      "options": [
+        "予約内容を確認しておきたいです。",
+        "予約内容を確認しないそうです。",
+        "予約内容に確認したいです。"
+      ],
+      "answer": "予約内容を確認しておきたいです。",
+      "explanation": "〜ておく表示事先做好準備。"
+    },
+    {
+      "id": "Q013",
+      "prompt": "「票已經售罄了。」韓文應選：",
+      "options": [
+        "표가 벌써 매진됐어요.",
+        "표를 벌써 매진했어요.",
+        "표가 벌써 신청했어요."
+      ],
+      "answer": "표가 벌써 매진됐어요.",
+      "explanation": "매진되다 表示售罄，主語為票。"
+    },
+    {
+      "id": "Q014",
+      "prompt": "「因為明天有考試，所以今天要早點睡。」韓文應選：",
+      "options": [
+        "내일 시험이 있기 때문에 오늘 일찍 자야 해요.",
+        "내일 시험이 있지만 오늘 일찍 자요 때문에.",
+        "내일 시험을 있기 때문에 오늘 일찍 자야 해요."
+      ],
+      "answer": "내일 시험이 있기 때문에 오늘 일찍 자야 해요.",
+      "explanation": "있기 때문에 表原因；자야 해요 表必須睡。"
+    },
+    {
+      "id": "Q015",
+      "prompt": "「一邊聽音樂一邊讀書」韓文應選：",
+      "options": [
+        "음악을 들으면서 공부해요.",
+        "음악을 듣기 때문에 공부해요.",
+        "음악을 들어야 공부해요."
+      ],
+      "answer": "음악을 들으면서 공부해요.",
+      "explanation": "-(으)면서 表同一主語同時做兩件事。"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Localization Is More Than Translation",
+      "category": "International Marketing",
+      "level": "B2-C1",
+      "body": "When a company enters a new market, translating its slogan is only the first step. Effective localization considers humor, payment habits, customer expectations, regulations, and local media practices. A campaign that succeeds in one country may feel confusing or inappropriate elsewhere. Companies therefore need local research and feedback before making large investments. Localization does not mean abandoning a global identity; it means expressing that identity in a way local audiences can understand.",
+      "vocab": [
+        "localization",
+        "customer expectations",
+        "regulations",
+        "investment",
+        "global identity"
+      ],
+      "questions": [
+        "Why is translation alone insufficient?",
+        "How can localization protect a brand’s global identity?"
+      ]
+    },
+    {
+      "title": "The Economics of an Entertainment Tour",
+      "category": "Entertainment Business",
+      "level": "B2",
+      "body": "A concert tour is a complex project involving venue rental, transport, staffing, promotion, ticketing, and risk management. Ticket revenue is only one part of the financial picture. Merchandise, sponsorships, and partnerships may also contribute, while exchange rates and local taxes affect costs. A successful tour balances the artist’s creative goals with realistic operational planning.",
+      "vocab": [
+        "venue rental",
+        "sponsorship",
+        "revenue",
+        "operational planning",
+        "exchange rate"
+      ],
+      "questions": [
+        "Name three possible revenue sources besides tickets.",
+        "Why can exchange rates affect a tour budget?"
+      ]
+    },
+    {
+      "title": "Why Streaming Changed Audience Behavior",
+      "category": "Media Studies",
+      "level": "B2-C1",
+      "body": "Streaming platforms changed not only where people watch programs but also how they discover them. Recommendation systems reduce the effort required to find content, yet they may repeatedly expose users to similar material. For international distributors, subtitles, dubbing, release timing, and platform partnerships can influence whether a program reaches viewers abroad. Availability does not automatically guarantee cultural acceptance.",
+      "vocab": [
+        "recommendation system",
+        "distributor",
+        "subtitles",
+        "dubbing",
+        "cultural acceptance"
+      ],
+      "questions": [
+        "What is one potential limitation of recommendation systems?",
+        "List two factors that can help a program reach overseas viewers."
+      ]
+    },
+    {
+      "title": "Exchange Rates and International Business",
+      "category": "Finance & Trade",
+      "level": "B2",
+      "body": "An exchange-rate movement can change the price of imported materials, overseas travel, and foreign sales when converted into the home currency. Exporters may benefit from a weaker domestic currency, but the result depends on production costs, contracts, and demand. Businesses often monitor currency exposure and may use financial tools to manage risk. The effect is rarely identical for every company.",
+      "vocab": [
+        "exchange-rate movement",
+        "imported materials",
+        "exporter",
+        "currency exposure",
+        "manage risk"
+      ],
+      "questions": [
+        "How can a weaker domestic currency affect exporters?",
+        "Why does the effect differ across companies?"
+      ]
+    },
+    {
+      "title": "Building a Cross-Cultural Team",
+      "category": "Business Communication",
+      "level": "B2",
+      "body": "Cross-cultural teams bring different experiences and problem-solving approaches. However, differences in feedback styles, decision-making expectations, and attitudes toward deadlines can create misunderstandings. Clear goals, documented decisions, and opportunities to ask questions help teams work together. Cultural awareness should encourage curiosity rather than stereotypes; individuals within the same culture may also have very different preferences.",
+      "vocab": [
+        "problem-solving",
+        "feedback style",
+        "documented decisions",
+        "cultural awareness",
+        "stereotype"
+      ],
+      "questions": [
+        "Name two sources of misunderstanding in cross-cultural teams.",
+        "Why should cultural awareness not become stereotyping?"
+      ]
+    },
+    {
+      "title": "From Fan Community to Global Brand",
+      "category": "Entertainment Marketing",
+      "level": "B2-C1",
+      "body": "A fan community can help an entertainment brand build long-term relationships with audiences. Fans share performances, discuss releases, and create user-generated content. Yet a company should not treat enthusiasm as unlimited permission to demand time or spending. Transparent event rules, accessible information, and respectful communication can support trust. Sustainable growth depends on both commercial planning and audience experience.",
+      "vocab": [
+        "fan community",
+        "user-generated content",
+        "transparent",
+        "accessible",
+        "sustainable growth"
+      ],
+      "questions": [
+        "How can fans contribute to a brand’s visibility?",
+        "What practices can help maintain audience trust?"
+      ]
+    }
+  ],
+  "case_studies": [
+    {
+      "title": "Case 01 — A Korean Content Brand Enters Taiwan",
+      "framework": "STP + 4P + localization",
+      "scenario": "A fictional Korean lifestyle-content brand plans to launch in Taiwan. Its team must decide which audience to target, how to adapt product descriptions, which channels to use, and how to price its first campaign.",
+      "tasks": [
+        "Define one primary target segment and justify it.",
+        "Adapt one message for Taiwanese consumers without changing the core brand identity.",
+        "Choose two promotion channels and define a measurable KPI."
+      ],
+      "model_points": [
+        "Segment by needs and behavior rather than age alone.",
+        "Use local-language customer support and clear shipping/return information.",
+        "Track conversion rate, repeat purchase, and customer acquisition cost."
+      ]
+    },
+    {
+      "title": "Case 02 — Planning a Japan Concert Promotion",
+      "framework": "Customer journey + risk management",
+      "scenario": "A fictional promoter is planning a concert for overseas fans in Japan. The information page must explain ticket application, lottery results, identity checks, venue access, and transport.",
+      "tasks": [
+        "Map the fan journey from announcement to venue entry.",
+        "Identify three points where unclear information could cause complaints.",
+        "Design a bilingual FAQ structure."
+      ],
+      "model_points": [
+        "Separate application, payment, result announcement, and entry rules.",
+        "Publish deadlines with time zone and date format clearly stated.",
+        "Provide official transport and venue-access information."
+      ]
+    },
+    {
+      "title": "Case 03 — Choosing a Streaming Release Strategy",
+      "framework": "Market entry + localization",
+      "scenario": "A fictional drama distributor is choosing between a simultaneous global release and staggered regional releases.",
+      "tasks": [
+        "Compare reach, piracy risk, marketing coordination, and licensing constraints.",
+        "Explain why subtitles and dubbing quality matter.",
+        "Recommend a strategy and state its assumptions."
+      ],
+      "model_points": [
+        "No strategy is universally best; rights and platform agreements constrain choices.",
+        "Localization quality affects comprehension and audience experience.",
+        "State measurable goals such as completion rate and regional audience growth."
+      ]
+    }
+  ]
 }

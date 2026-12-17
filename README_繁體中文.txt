@@ -1,18 +1,25 @@
-LINGUA Writing Studio 1.3 — 九大學測英文作文模板
+LINGUA Ultimate 1.2 — Content Expansion
 
-本資料包收錄九種兩段式進階作文架構：
-1. Personal Experience Narrative 個人經驗敘事
-2. Single-Picture Writing 單圖描述與延伸
-3. Two-Picture Comparison 雙圖比較
-4. Chart Analysis 圖表分析
-5. Four-Panel Comic 四格漫畫敘事
-6. Comparison and Contrast 比較與對照
-7. Advantages and Disadvantages 優缺點分析
-8. Opinion and Argumentative Writing 觀點與論證
-9. Problem-Solution Writing 問題與解決方案
+本套件是獨立教材資料包，不會自動覆蓋或修改你目前 GitHub Pages 上的網站。
 
-每種模板包含：適用情境、兩段式段落任務、寫作步驟、英文句型框架、發想問題與常見失分陷阱。
+內容統計
+- 英文詞彙／片語：59
+- 日文詞彙／句型：30
+- 韓文詞彙／句型：30
+- 英文文法主題：15
+- 三語混合練習題：15
+- 閱讀文章：6
+- 商業／娛樂產業案例：3
 
-使用原則：模板是思考架構，不是整篇背誦稿。請依題目要求調整段落內容、立場與例子；不可為了套模板而加入題目不需要的反方論點。
+檔案說明
+- content_pack.json：完整結構化資料，適合後續匯入網站資料庫。
+- vocabulary.csv：詞彙表，可用試算表檢視或整理。
 
-本包為獨立教材資料，不會自動修改既有 LINGUA 網站。請先保留網站 JSON 備份，待匯入功能支援此格式後再整合。
+重要：目前尚未確認你線上網站的實際匯入資料格式，因此不要把此 JSON 直接匯入網站的「備份還原」功能；那個功能通常期待的是整站備份，而不是教材資料包。請先保留原檔。若要整合進網站，需要依照網站目前的資料結構製作專用匯入器。
+
+學習建議
+1. 英文先讀詞彙例句，再遮住中文回想語意與搭配詞。
+2. 日文注意漢字讀音與助詞搭配；例句可跟讀。
+3. 韓文注意 받침 與連音；文法先辨識句尾功能，再自行造句。
+4. 閱讀題先用文章找證據，不要只靠印象作答。
+5. 案例題請寫出假設、分析依據、建議與 KPI。
