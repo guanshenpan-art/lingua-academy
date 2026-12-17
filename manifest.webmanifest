@@ -1,8 +1,1 @@
-{
-  "name": "LINGUA 2.0",
-  "short_name": "LINGUA",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#eee8dc",
-  "theme_color": "#702f35"
-}
+{"name":"LINGUA Ultimate Learning Studio","short_name":"LINGUA","start_url":"./","display":"standalone","background_color":"#f5f1e9","theme_color":"#29231f","description":"A multilingual learning ecosystem for English, Japanese and Korean.","icons":[]}

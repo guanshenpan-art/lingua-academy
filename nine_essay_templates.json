@@ -1,0 +1,128 @@
+{
+  "pack_id": "lingua-writing-studio-1.3",
+  "title": "LINGUA Writing Studio — Nine Advanced GSAT Essay Templates",
+  "language": "English",
+  "format": "two-paragraph",
+  "level": "Advanced",
+  "templates": [
+    {
+      "id": 1,
+      "name": "Personal Experience Narrative",
+      "zh_name": "個人經驗敘事",
+      "purpose": "敘述一次經驗、挑戰或重要轉折，並呈現個人成長。",
+      "paragraphs": [
+        {"role": "Background, event, and challenge", "steps": ["交代時間、地點與情境", "指出事件如何發生", "具體描述當時的困難、情緒或衝突"]},
+        {"role": "Turning point, outcome, and reflection", "steps": ["說明採取的行動或關鍵轉折", "交代結果及其影響", "以具體反思收束，避免空泛地說自己學到很多"]}
+      ],
+      "sentence_frames": ["What initially seemed to be a minor incident soon turned into a challenge that tested my patience.", "It was not until I ... that I began to realize ...", "Looking back, I have come to understand that ..."],
+      "development_prompts": ["What exactly made the situation difficult?", "What did you do, and why?", "What changed in your behavior afterward?"],
+      "common_traps": ["只列事件，沒有轉折", "情緒詞重複但沒有具體細節", "結尾只寫 I learned a lot"]
+    },
+    {
+      "id": 2,
+      "name": "Single-Picture Writing",
+      "zh_name": "單圖描述與延伸",
+      "purpose": "描述單張圖片，分析情境並延伸到更廣泛的觀點。",
+      "paragraphs": [
+        {"role": "Picture description and situational analysis", "steps": ["先交代整體場景", "描述主要人物、動作及可見細節", "推論情境但避免把猜測當成事實"]},
+        {"role": "Broader perspective, impact, and reflection", "steps": ["連結圖片所呈現的議題", "解釋其原因、影響或重要性", "提出個人觀點、做法或反思"]}
+      ],
+      "sentence_frames": ["The picture captures a scene in which ...", "What makes this scene noteworthy is not merely ..., but ...", "This situation reflects a broader issue: ..."],
+      "development_prompts": ["Which details are directly visible?", "What larger issue might the scene represent?", "Why does that issue matter in everyday life?"],
+      "common_traps": ["逐項點名圖片物件", "過度臆測人物身分或動機", "第二段沒有超越圖片描述"]
+    },
+    {
+      "id": 3,
+      "name": "Two-Picture Comparison",
+      "zh_name": "雙圖比較",
+      "purpose": "比較兩張圖片中的情境、行為或選擇，並提出解釋與立場。",
+      "paragraphs": [
+        {"role": "Description and comparison", "steps": ["分別概述兩張圖片的核心情境", "指出一至兩項關鍵相同點或差異", "使用明確比較軸線，例如目的、方式、互動或環境"]},
+        {"role": "Reasons, evaluation, and personal view", "steps": ["解釋差異可能形成的原因", "分析各自的優勢、限制或適用情境", "提出有條件、有理由的個人選擇"]}
+      ],
+      "sentence_frames": ["While both pictures show ..., they differ considerably in the way ...", "The contrast may stem from differences in ...", "Rather than claiming that one option is universally better, I would argue that ..."],
+      "development_prompts": ["What is the fairest basis for comparison?", "What circumstances might explain the difference?", "For whom or under what conditions is each option suitable?"],
+      "common_traps": ["第一段只寫圖一再寫圖二，沒有比較", "只用 better / worse 評價", "沒有交代選擇背後的條件"]
+    },
+    {
+      "id": 4,
+      "name": "Chart Analysis",
+      "zh_name": "圖表分析",
+      "purpose": "描述數據與趨勢，解釋可能原因並評估其意義。",
+      "paragraphs": [
+        {"role": "Data overview and trends", "steps": ["指出圖表主題與比較對象", "概括最高、最低或主要變化", "引用關鍵數據，不必逐一抄錄所有數字"]},
+        {"role": "Possible causes, implications, and view", "steps": ["提出合理且審慎的可能原因", "說明趨勢可能造成的影響", "提出觀察、建議或限制"]}
+      ],
+      "sentence_frames": ["The chart illustrates how ... changed over the period shown.", "The most striking feature is that ...", "One possible explanation for this pattern is ..."],
+      "development_prompts": ["Which figures best reveal the overall pattern?", "Does the chart show correlation or prove causation?", "What additional information would be needed for a firm conclusion?"],
+      "common_traps": ["把相關性寫成因果關係", "數字堆砌而沒有趨勢概括", "忽略單位、期間或樣本限制"]
+    },
+    {
+      "id": 5,
+      "name": "Four-Panel Comic",
+      "zh_name": "四格漫畫敘事",
+      "purpose": "依照連續畫面建立情節、衝突、轉折與寓意。",
+      "paragraphs": [
+        {"role": "Plot and conflict", "steps": ["依畫面順序交代人物與起因", "描述事件如何逐步發展", "凸顯核心衝突或意外"]},
+        {"role": "Resolution and reflection", "steps": ["說明結局或最後一格的轉變", "解釋人物反應或事件後果", "點出故事所呈現的觀念，但避免硬套說教"]}
+      ],
+      "sentence_frames": ["The story begins with ..., but the situation soon takes an unexpected turn.", "Just when ..., ...", "The final panel reveals that ..."],
+      "development_prompts": ["What links each panel to the next?", "Which moment changes the direction of the story?", "Does the ending create irony, humor, or a lesson?"],
+      "common_traps": ["逐格翻譯，缺少連貫敘事", "時態混亂", "寓意與故事內容沒有關聯"]
+    },
+    {
+      "id": 6,
+      "name": "Comparison and Contrast",
+      "zh_name": "比較與對照",
+      "purpose": "比較兩種制度、選擇、生活方式或觀點，做出有根據的判斷。",
+      "paragraphs": [
+        {"role": "Introduce subjects and key differences", "steps": ["定義比較的兩個對象", "選擇共同比較標準", "說明最重要的差異與相似處"]},
+        {"role": "Trade-offs and conclusion", "steps": ["分析差異帶來的實際影響", "承認各方案的限制", "依照目標或情境提出結論"]}
+      ],
+      "sentence_frames": ["Although the two approaches share the goal of ..., they differ in ...", "A key distinction lies in ...", "The more suitable choice ultimately depends on ..."],
+      "development_prompts": ["Are the two options being compared on equal terms?", "What criteria matter most?", "Could the best choice vary by person or context?"],
+      "common_traps": ["比較標準前後不一致", "只描述差異而不分析影響", "結論沒有回應前文標準"]
+    },
+    {
+      "id": 7,
+      "name": "Advantages and Disadvantages",
+      "zh_name": "優缺點分析",
+      "purpose": "平衡分析某項現象或措施的正面效益與負面限制。",
+      "paragraphs": [
+        {"role": "Benefits and positive effects", "steps": ["指出現象或措施的核心特徵", "提出主要優點", "用因果鏈或具體例子解釋優點如何產生"]},
+        {"role": "Drawbacks, limitations, and evaluation", "steps": ["提出真正不同的缺點", "解釋受影響的對象與條件", "權衡利弊並提出整體評估"]}
+      ],
+      "sentence_frames": ["One notable advantage is that ...", "This can be particularly beneficial when ...", "Nevertheless, these benefits should be weighed against ..."],
+      "development_prompts": ["Who benefits most, and who may be disadvantaged?", "Is the drawback inevitable or manageable?", "What conditions would make the overall outcome positive?"],
+      "common_traps": ["優缺點只是換句話說", "缺點沒有具體影響", "結尾沒有真正權衡"]
+    },
+    {
+      "id": 8,
+      "name": "Opinion and Argumentative Writing",
+      "zh_name": "觀點與論證",
+      "purpose": "針對議題提出清楚立場，以理由、證據與回應反方建立論證。",
+      "paragraphs": [
+        {"role": "Position and supporting reasons", "steps": ["直接回應題目並界定立場", "提出一至兩個不同層次的理由", "以例子、情境或因果推論支持理由"]},
+        {"role": "Counterargument, response, and conclusion", "steps": ["承認合理的反方疑慮", "說明其適用範圍或不足", "回到核心立場並提出成熟結論"]}
+      ],
+      "sentence_frames": ["I would argue that ..., primarily because ...", "Admittedly, critics may point out that ...", "However, this concern does not necessarily outweigh ..."],
+      "development_prompts": ["Can the reason be explained as a cause-and-effect chain?", "What is the strongest reasonable objection?", "How can the position be qualified rather than absolute?"],
+      "common_traps": ["立場模糊", "理由重複或只有口號", "反方論點被扭曲成容易反駁的版本"]
+    },
+    {
+      "id": 9,
+      "name": "Problem-Solution Writing",
+      "zh_name": "問題與解決方案",
+      "purpose": "分析問題的成因與影響，提出可執行且能回應根因的方案。",
+      "paragraphs": [
+        {"role": "Problem, causes, and consequences", "steps": ["明確界定問題與受影響對象", "分析主要成因，而非只描述表面現象", "說明短期或長期後果"]},
+        {"role": "Solutions, feasibility, and conclusion", "steps": ["提出具體行動者與措施", "解釋措施如何對應問題成因", "評估可行性、限制與預期效果"]}
+      ],
+      "sentence_frames": ["The issue is not simply that ..., but that ...", "One underlying cause is ...", "A practical response would be to ..., which could ..."],
+      "development_prompts": ["What is the root cause rather than the visible symptom?", "Who has the authority and resources to act?", "How would success be measured?"],
+      "common_traps": ["方案太抽象，例如 everyone should try harder", "提出的方案沒有對應成因", "沒有考慮執行者與資源"]
+    }
+  ],
+  "writing_studio_features": ["題型辨識", "兩段式段落骨架", "發想提示", "主題句練習", "理由延伸與舉例", "高級替代詞與自然搭配詞欄位", "句型改寫練習", "作文草稿保存", "自我檢核清單", "線上 AI 批改預留介面；離線使用預設檢核"],
+  "note": "These are adaptable planning frameworks, not memorized essays. Follow the exact task prompt and word limit; do not force a counterargument or fixed structure when the prompt does not call for one."
+}
