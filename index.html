@@ -1,39 +1,51 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#29231f"><meta name="description" content="LINGUA Ultimate 3.0 — multilingual learning ecosystem">
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
-<title>LINGUA 3.0 — Ultimate Learning Studio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f2ea">
+  <meta name="description" content="LINGUA Ultimate 3.0 — English, Japanese, Korean and Business learning studio.">
+  <title>LINGUA Ultimate 3.0</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="app-shell">
-<aside class="sidebar" id="sidebar">
-  <div class="brand"><div class="brand-mark">L.</div><div><b>LINGUA</b><small>ULTIMATE LEARNING STUDIO</small></div></div>
-  <div class="side-label">YOUR LEARNING SPACE</div>
-  <nav id="mainNav">
-    <button class="nav-item active" data-page="home"><span>⌂</span>總覽 Dashboard</button>
-    <button class="nav-item" data-page="english"><span>EN</span>English Academy</button>
-    <button class="nav-item" data-page="japanese"><span>日</span>Japanese Academy</button>
-    <button class="nav-item" data-page="korean"><span>한</span>Korean Academy</button>
-    <button class="nav-item" data-page="vocab"><span>▤</span>Vocabulary Lab</button>
-    <button class="nav-item" data-page="grammar"><span>文</span>Grammar Lab</button>
-    <button class="nav-item" data-page="exam"><span>◷</span>Exam Center</button>
-    <button class="nav-item" data-page="writing"><span>✎</span>Writing Studio</button>
-    <button class="nav-item" data-page="business"><span>↗</span>Business English</button>
-    <button class="nav-item" data-page="magazine"><span>▧</span>LINGUA Magazine</button>
-    
-    <button class="nav-item" data-page="desk"><span>▣</span>My Desk</button>
-  </nav>
-  <div class="sidebar-bottom"><div class="offline-pill"><i></i><span id="connectionText">LOCAL LEARNING READY</span></div><small>VERSION 3.0 · YOUR OWN LANGUAGE WORLD</small></div>
-</aside>
-<main class="main-area">
-<header class="topbar"><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="crumb" id="crumb">OVERVIEW <span>/</span> DASHBOARD</div><div class="top-actions"><span class="date-chip" id="todayDate"></span><button class="icon-btn" id="quickBackup" title="Export data">⇩</button></div></header>
-<div id="phaseNotice" class="phase-notice" role="status">LINGUA 3.0 · Local-first foundation · Your existing learning data is preserved</div><div id="pageContent" class="page-content"></div>
-<footer>LINGUA ULTIMATE 3.0 <span>LEARN WIDER. THINK DEEPER. SPEAK THE WORLD.</span></footer>
-</main>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="dashboard">
+      <span class="brand-mark">L</span><span><b>LINGUA</b><small>ULTIMATE 3.0</small></span>
+    </a>
+    <div class="profile-mini"><div class="avatar">✦</div><div><b>My Learning Desk</b><small>One step at a time.</small></div></div>
+    <nav id="navigation">
+      <p class="nav-label">WORKSPACE</p>
+      <button class="nav-item active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+      <p class="nav-label">ACADEMIES</p>
+      <button class="nav-item" data-page="english"><span>Ｅ</span> English Academy <i>🐻</i></button>
+      <button class="nav-item" data-page="japanese"><span>あ</span> Japanese Academy <i>🐰</i></button>
+      <button class="nav-item" data-page="korean"><span>한</span> Korean Academy <i>🐱</i></button>
+      <button class="nav-item" data-page="business"><span>↗</span> Business Academy <i>🦊</i></button>
+      <p class="nav-label">STUDY TOOLS</p>
+      <button class="nav-item" data-page="vocabulary"><span>▤</span> Vocabulary Lab</button>
+      <button class="nav-item" data-page="grammar"><span>文</span> Grammar Lab</button>
+      <button class="nav-item" data-page="writing"><span>✎</span> Writing Studio</button>
+      <button class="nav-item" data-page="exam"><span>✓</span> Exam Center <i>🐧</i></button>
+      <button class="nav-item" data-page="magazine"><span>▧</span> LINGUA Magazine</button>
+      <button class="nav-item" data-page="desk"><span>▣</span> Personal Desk</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="offline-pill"><span></span> Local-first workspace</div><small>Version 3.0 · Fresh start</small></div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="crumb">LINGUA <span>/</span> <b id="pageName">Dashboard</b></div>
+      <div class="top-actions"><span class="date-label" id="todayLabel"></span><button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button><button class="avatar small-avatar">✦</button></div>
+    </header>
+    <section class="page-content" id="pageContent"></section>
+    <footer>LINGUA ULTIMATE 3.0 <span>Built for curious minds · Learn across borders.</span></footer>
+  </main>
 </div>
 <div class="toast" id="toast"></div>
-<input type="file" id="importFile" accept=".json,.txt,.csv,.md,.markdown,.docx,.pdf" hidden>
 <script src="app.js"></script>
-</body></html>
+</body>
+</html>

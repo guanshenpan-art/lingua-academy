@@ -1,10 +1,9 @@
 {
   "name": "LINGUA Ultimate 3.0",
   "short_name": "LINGUA",
-  "description": "Personal multilingual learning studio",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f1e8",
-  "theme_color": "#f7f1e8",
-  "lang": "zh-Hant"
+  "background_color": "#f7f3ed",
+  "theme_color": "#f7f2ea",
+  "description": "A multilingual learning studio."
 }
