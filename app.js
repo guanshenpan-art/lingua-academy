@@ -107,3 +107,174 @@ document.getElementById("menuBtn").onclick=()=>document.getElementById("sidebar"
 document.getElementById("todayLabel").textContent=new Date().toLocaleDateString("zh-TW",{year:"numeric",month:"short",day:"numeric",weekday:"short"});
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 render("dashboard");
+
+/* LINGUA English Library */
+(function () {
+  const books = [
+    {
+      title: "English Academy Content Pack 01",
+      subtitle: "Advanced Vocabulary, Cloze, Reading & Writing",
+      file: "LINGUA_English_Academy_Content_Pack_01.docx"
+    },
+    {
+      title: "English Academy Content Pack 02",
+      subtitle: "Advanced English Learning Materials",
+      file: "LINGUA_English_Academy_Content_Pack_02.docx"
+    },
+    {
+      title: "English Academy Content Pack 03",
+      subtitle: "Advanced English Learning Materials",
+      file: "LINGUA_English_Academy_Content_Pack_03.docx"
+    }
+  ];
+
+  const base =
+    "https://raw.githubusercontent.com/guanshenpan-art/lingua-academy/main/content/english/";
+
+  const nav = document.getElementById("navigation");
+  const anchor = nav.querySelector('[data-page="english"]');
+
+  if (anchor && !nav.querySelector("[data-library]")) {
+    anchor.insertAdjacentHTML(
+      "afterend",
+      '<button class="nav-item" data-library><span>▤</span> English Library</button>'
+    );
+  }
+
+  function showLibrary() {
+    document.querySelectorAll(".nav-item").forEach(b =>
+      b.classList.remove("active")
+    );
+
+    nav.querySelector("[data-library]").classList.add("active");
+    document.getElementById("pageName").textContent = "English Library";
+
+    document.getElementById("pageContent").innerHTML = `
+      <div class="eyebrow">LINGUA DIGITAL LIBRARY</div>
+      <h1 class="page-title">English Library</h1>
+      <p class="page-subtitle">
+        Your English learning materials, all in one place.
+      </p>
+
+      <div class="hero" style="margin-top:22px">
+        <div>
+          <div class="eyebrow">YOUR PERSONAL COLLECTION</div>
+          <h1>Read. Learn. Improve.</h1>
+          <p>直接在 LINGUA 網站閱讀完整英文教材。</p>
+        </div>
+        <div class="hero-art">📚</div>
+      </div>
+
+      <div class="section-head">
+        <h2>My English Books</h2>
+        <small>3 learning packs</small>
+      </div>
+
+      <div class="grid" id="englishBooks">
+        ${books.map((b, i) => `
+          <div class="card">
+            <div class="emoji">📖</div>
+            <h3>${b.title}</h3>
+            <p>${b.subtitle}</p>
+            <button class="btn" data-read="${i}" style="margin-top:14px">
+              Read book ↗
+            </button>
+            <a href="${base + b.file}" download
+              style="display:block;margin-top:13px;color:#806b5b;font-size:11px">
+              Download DOCX ↓
+            </a>
+          </div>
+        `).join("")}
+      </div>
+
+      <div class="panel" id="bookReader" style="margin-top:24px;display:none">
+        <div class="section-head">
+          <h2 id="bookTitle">Book reader</h2>
+          <button class="btn secondary" id="closeBook">Close</button>
+        </div>
+        <div id="bookContent">Loading...</div>
+      </div>
+    `;
+
+    document.querySelectorAll("[data-read]").forEach(button => {
+      button.onclick = () => openBook(Number(button.dataset.read));
+    });
+
+    document.getElementById("closeBook").onclick = () => {
+      document.getElementById("bookReader").style.display = "none";
+    };
+
+    window.scrollTo(0, 0);
+  }
+
+  async function openBook(index) {
+    const book = books[index];
+    const reader = document.getElementById("bookReader");
+    const content = document.getElementById("bookContent");
+
+    reader.style.display = "block";
+    document.getElementById("bookTitle").textContent = book.title;
+    content.innerHTML = "<p>正在載入教材，請稍候……</p>";
+    reader.scrollIntoView({ behavior: "smooth" });
+
+    try {
+      if (!window.mammoth) {
+        await new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src =
+            "https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js";
+          script.onload = resolve;
+          script.onerror = reject;
+          document.head.appendChild(script);
+        });
+      }
+
+      const response = await fetch(base + book.file);
+
+      if (!response.ok) {
+        throw new Error("教材檔案讀取失敗：" + response.status);
+      }
+
+      const arrayBuffer = await response.arrayBuffer();
+      const result = await window.mammoth.convertToHtml({ arrayBuffer });
+
+      content.innerHTML = `
+        <style>
+          .lingua-book {
+            line-height: 2;
+            font-size: 14px;
+            overflow-wrap: anywhere;
+          }
+          .lingua-book h1,
+          .lingua-book h2,
+          .lingua-book h3 {
+            margin-top: 28px;
+            color: var(--ink);
+          }
+          .lingua-book p {
+            line-height: 2;
+            margin: 12px 0;
+          }
+          .lingua-book li {
+            margin: 8px 0;
+            line-height: 1.9;
+          }
+        </style>
+        <div class="lingua-book">${result.value}</div>
+      `;
+    } catch (error) {
+      content.innerHTML = `
+        <div class="notice">
+          教材暫時無法載入。請確認網路連線後重試。<br>
+          錯誤資訊：${String(error.message)}
+        </div>
+      `;
+    }
+  }
+
+  nav.addEventListener("click", event => {
+    if (event.target.closest("[data-library]")) {
+      showLibrary();
+    }
+  });
+})();
